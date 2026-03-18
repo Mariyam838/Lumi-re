@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumière — Luxury Beauty & Wellness, Dubai</title>
+<meta name="description" content="Dubai's most refined beauty sanctuary. Book signature treatments, specialist appointments, and exclusive memberships at Lumière.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor-dot"></div>
+<div class="cursor-ring"></div>
+
+<!-- ════════════════════ SPLASH ════════════════════ -->
+<div id="splash">
+  <div class="splash-inner">
+    <div class="splash-wordmark">Lumi<em>è</em>re</div>
+    <p class="splash-sub">Luxury Beauty &amp; Wellness · Dubai</p>
+  </div>
+  <div class="splash-loader"><div class="splash-loader-bar"></div></div>
+</div>
+
+<!-- ════════════════════ NAV ════════════════════ -->
+<nav id="mainNav">
+  <a class="nav-logo" href="#" onclick="showPage('home')">Lumi<em>è</em>re</a>
+  <ul class="nav-center">
+    <li><a href="#" id="nl-home"        onclick="showPage('home')"        class="active">Home</a></li>
+    <li><a href="#" id="nl-services"    onclick="showPage('services')">Services</a></li>
+    <li><a href="#" id="nl-specialists" onclick="showPage('specialists')">Specialists</a></li>
+    <li><a href="#" id="nl-about"       onclick="showPage('about')">About</a></li>
+    <li><a href="#" id="nl-contact"     onclick="showPage('contact')">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="nav-icon-btn" onclick="showPage('profile')" title="Account">&#9825;</button>
+    <button class="nav-book" onclick="showPage('booking')">Book Now</button>
+    <button class="burger" id="burgerBtn" onclick="toggleMobileMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE OVERLAY -->
+<div class="mobile-overlay" id="mobileOverlay">
+  <button class="mo-close" onclick="toggleMobileMenu()">×</button>
+  <a href="#" onclick="showPage('home')">Home</a>
+  <a href="#" onclick="showPage('services')">Services</a>
+  <a href="#" onclick="showPage('specialists')">Specialists</a>
+  <a href="#" onclick="showPage('about')">About</a>
+  <a href="#" onclick="showPage('contact')">Contact</a>
+  <a href="#" onclick="showPage('booking')">Book Now</a>
+  <a href="#" onclick="showPage('profile')">My Account</a>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     HOME PAGE
+══════════════════════════════════════════════════ -->
+<div id="page-home" class="page active">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-left">
+      <p class="hero-eyebrow">Luxury Beauty &amp; Wellness</p>
+      <h1 class="hero-title">Where Beauty<br>Meets <em>Artistry</em></h1>
+      <p class="hero-desc">Bespoke treatments curated by master aestheticians in an environment of unparalleled refinement — in the heart of Dubai.</p>
+      <div class="hero-actions">
+        <button class="btn-fill" onclick="showPage('booking')">Reserve an Experience</button>
+        <button class="btn-text" onclick="showPage('services')">Explore Services</button>
+      </div>
+      <span class="hero-meta">DIFC Gate Village, Dubai &nbsp;·&nbsp; Est. 2013</span>
+    </div>
+    <div class="hero-right">
+      <img class="hero-right-img" src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1400&q=80" alt="Lumière Salon">
+      <div class="hero-right-overlay"></div>
+      <div class="hero-badge">
+        <div class="hero-badge-num">8,500+</div>
+        <div class="hero-badge-label">Transformed Clients</div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span class="marquee-item">Hair <span class="dot"></span></span>
+      <span class="marquee-item">Skincare <span class="dot"></span></span>
+      <span class="marquee-item">Massage <span class="dot"></span></span>
+      <span class="marquee-item">Nail Art <span class="dot"></span></span>
+      <span class="marquee-item">Gold Facials <span class="dot"></span></span>
+      <span class="marquee-item">Balayage <span class="dot"></span></span>
+      <span class="marquee-item">Oud Ritual <span class="dot"></span></span>
+      <span class="marquee-item">Membership <span class="dot"></span></span>
+    </div>
+  </div>
+
+  <!-- CATEGORIES -->
+  <section class="cat-section">
+    <div class="cat-header">
+      <div>
+        <span class="s-eyebrow">Our World</span>
+        <h2 class="s-title">Explore by <em>Category</em></h2>
+      </div>
+      <button class="btn-text" onclick="showPage('services')">All Services</button>
+    </div>
+    <div class="cat-grid">
+      <div class="cat-tile" onclick="filterAndGo('Hair')">
+        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&q=80" alt="Hair">
+        <div class="cat-tile-overlay">
+          <p class="cat-tile-label">Hair</p>
+          <p class="cat-tile-count">12 Services</p>
+        </div>
+        <div class="cat-tile-arrow">→</div>
+      </div>
+      <div class="cat-tile" onclick="filterAndGo('Skin')">
+        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=80" alt="Skin">
+        <div class="cat-tile-overlay">
+          <p class="cat-tile-label">Skin</p>
+          <p class="cat-tile-count">9 Services</p>
+        </div>
+        <div class="cat-tile-arrow">→</div>
+      </div>
+      <div class="cat-tile" onclick="filterAndGo('Massage')">
+        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600&q=80" alt="Massage">
+        <div class="cat-tile-overlay">
+          <p class="cat-tile-label">Massage</p>
+          <p class="cat-tile-count">8 Services</p>
+        </div>
+        <div class="cat-tile-arrow">→</div>
+      </div>
+      <div class="cat-tile" onclick="filterAndGo('Nails')">
+        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80" alt="Nails">
+        <div class="cat-tile-overlay">
+          <p class="cat-tile-label">Nails</p>
+          <p class="cat-tile-count">7 Services</p>
+        </div>
+        <div class="cat-tile-arrow">→</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED SERVICES -->
+  <section class="services-section">
+    <div class="services-header">
+      <div>
+        <span class="s-eyebrow reveal">Signature Offerings</span>
+        <h2 class="s-title reveal reveal-delay-1">Our Most <em>Beloved</em> Treatments</h2>
+        <div class="s-line reveal reveal-delay-2"></div>
+      </div>
+      <button class="btn-outline reveal" onclick="showPage('services')">View All Services</button>
+    </div>
+    <div class="services-grid" id="home-services-grid">
+      <!-- rendered by JS -->
+    </div>
+  </section>
+
+  <!-- EDITORIAL STRIP -->
+  <div class="editorial-strip">
+    <div class="editorial-img">
+      <img src="https://images.unsplash.com/photo-1612817159949-195b6eb9e31a?w=900&q=80" alt="Luxury Salon Interior">
+    </div>
+    <div class="editorial-copy">
+      <span class="s-eyebrow reveal">The Lumière Promise</span>
+      <h2 class="s-title reveal reveal-delay-1">An Experience Beyond <em>Beauty</em></h2>
+      <div class="s-line reveal reveal-delay-2"></div>
+      <p class="s-sub reveal reveal-delay-3">Every detail has been considered — from the botanicals we source to the way light falls in our treatment rooms. We believe beauty is not a service. It is a state of being.</p>
+      <div style="margin-top:40px" class="reveal reveal-delay-4">
+        <button class="btn-fill" onclick="showPage('about')" style="background:var(--gold-light);color:var(--espresso)">Our Story</button>
+      </div>
+      <div class="editorial-num">13</div>
+    </div>
+  </div>
+
+  <!-- SPECIALISTS -->
+  <section class="spec-section">
+    <div class="spec-header">
+      <div>
+        <span class="s-eyebrow reveal">Expert Hands</span>
+        <h2 class="s-title reveal reveal-delay-1">Meet Our <em>Specialists</em></h2>
+        <div class="s-line reveal reveal-delay-2"></div>
+      </div>
+      <button class="btn-text reveal" onclick="showPage('specialists')">Meet All Specialists</button>
+    </div>
+    <div class="spec-grid" id="home-spec-grid">
+      <!-- rendered by JS -->
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats-bar">
+    <div class="stat-cell reveal"><span class="stat-num">12+</span><span class="stat-label">Years of Excellence</span></div>
+    <div class="stat-cell reveal reveal-delay-1"><span class="stat-num">8,500+</span><span class="stat-label">Happy Clients</span></div>
+    <div class="stat-cell reveal reveal-delay-2"><span class="stat-num">36</span><span class="stat-label">Signature Services</span></div>
+    <div class="stat-cell reveal reveal-delay-3"><span class="stat-num">15</span><span class="stat-label">Expert Specialists</span></div>
+  </div>
+
+  <!-- PROMO BANNER -->
+  <section class="promo-banner">
+    <div class="promo-text">
+      <span class="s-eyebrow">Seasonal Offer</span>
+      <h2 class="s-title reveal">New Season,<br>New <em>Rituals</em></h2>
+      <div class="s-line reveal"></div>
+      <p class="s-sub reveal" style="max-width:400px">Indulge in two signature treatments and receive a complimentary luxury product. Limited availability — reserve your experience today.</p>
+      <button class="btn-fill reveal" style="margin-top:32px" onclick="showPage('services')">Discover Offers</button>
+    </div>
+    <div class="promo-num">30%</div>
+    <div class="promo-badge">
+      <span class="promo-badge-num">30</span>
+      <span class="promo-badge-off">% OFF</span>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testi-section">
+    <div class="testi-header">
+      <span class="s-eyebrow">Client Stories</span>
+      <h2 class="s-title">Words of <em>Praise</em></h2>
+      <div class="s-line" style="margin:20px auto"></div>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="testi-body">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"The Gold Radiance Facial transformed my skin completely. Sofia's expertise is unmatched — I left glowing and utterly pampered."</p>
+          <div class="testi-author">
+            <img class="testi-avatar" src="https://images.unsplash.com/photo-1494790108755-2616b2e13e09?w=80&q=80" alt="">
+            <div><p class="testi-name">Mariam Al Rashid</p><p class="testi-date">February 2025</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal reveal-delay-2">
+        <div class="testi-body">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"The Arabian Oud Ritual is an experience unlike any other. I have visited luxury spas globally and this stands at the very top."</p>
+          <div class="testi-author">
+            <img class="testi-avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&q=80" alt="">
+            <div><p class="testi-name">Charlotte Beaumont</p><p class="testi-date">January 2025</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal reveal-delay-3">
+        <div class="testi-body">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Aisha understood exactly what my skin needed. The attention to detail at Lumière is extraordinary. My forever salon."</p>
+          <div class="testi-author">
+            <img class="testi-avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=80&q=80" alt="">
+            <div><p class="testi-name">Noor Khalifa</p><p class="testi-date">March 2025</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div>
+        <span class="footer-logo">Lumi<em>è</em>re</span>
+        <p class="footer-desc">A sanctuary of refined beauty in the heart of Dubai, where artistry, luxury, and wellness converge into a singular experience.</p>
+      </div>
+      <div>
+        <p class="footer-heading">Navigate</p>
+        <ul class="footer-links">
+          <li><a href="#" onclick="showPage('home')">Home</a></li>
+          <li><a href="#" onclick="showPage('services')">Services</a></li>
+          <li><a href="#" onclick="showPage('specialists')">Specialists</a></li>
+          <li><a href="#" onclick="showPage('booking')">Book Now</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Company</p>
+        <ul class="footer-links">
+          <li><a href="#" onclick="showPage('about')">About Us</a></li>
+          <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+          <li><a href="#" onclick="showPage('faq')">FAQ</a></li>
+          <li><a href="#" onclick="showPage('faq')">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer-heading">Visit</p>
+        <p style="font-size:13px;color:rgba(250,248,243,0.5);line-height:1.9">DIFC Gate Village<br>Building 7, Dubai<br><br>Mon–Sat: 9am – 9pm<br>Sun: 10am – 7pm</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 Lumière Beauty. All rights reserved.</p>
+      <div class="footer-social">
+        <a class="social-btn" href="#">in</a>
+        <a class="social-btn" href="#">ig</a>
+        <a class="social-btn" href="#">tw</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     SERVICES PAGE
+══════════════════════════════════════════════════ -->
+<div id="page-services" class="page">
+  <div class="page-hero">
+    <div class="page-hero-big">Services</div>
+    <div class="page-hero-inner">
+      <span class="s-eyebrow">Our Offerings</span>
+      <h1 class="s-title">Curated <em>Treatments</em></h1>
+      <div class="s-line"></div>
+      <p class="s-sub">Each service is designed with the finest ingredients and expert technique to deliver transformative, lasting results.</p>
+    </div>
+  </div>
+  <section style="padding:60px">
+    <div class="filters-row" id="svc-filters">
+      <button class="filter-pill active" onclick="filterServices('All',this)">All Services</button>
+      <button class="filter-pill" onclick="filterServices('Hair',this)">Hair</button>
+      <button class="filter-pill" onclick="filterServices('Skin',this)">Skin</button>
+      <button class="filter-pill" onclick="filterServices('Massage',this)">Massage</button>
+      <button class="filter-pill" onclick="filterServices('Nails',this)">Nails</button>
+    </div>
+    <div class="svc-page-grid" id="svc-page-grid"></div>
+  </section>
+  <footer>
+    <div class="footer-bottom" style="border-top:none;padding-top:0">
+      <p class="footer-copy">© 2025 Lumière Beauty.</p>
+      <div class="footer-social">
+        <a class="social-btn" href="#">ig</a>
+        <a class="social-btn" href="#">in</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     SPECIALISTS PAGE
+══════════════════════════════════════════════════ -->
+<div id="page-specialists" class="page">
+  <div class="page-hero">
+    <div class="page-hero-big">Team</div>
+    <div class="page-hero-inner">
+      <span class="s-eyebrow">Meet the Team</span>
+      <h1 class="s-title">Our <em>Experts</em></h1>
+      <div class="s-line"></div>
+      <p class="s-sub">Handpicked masters of their craft, each specialist brings years of international training and genuine passion for beauty.</p>
+    </div>
+  </div>
+  <section style="padding:60px">
+    <div class="spec-page-grid" id="spec-page-grid"></div>
+  </section>
+  <footer>
+    <div class="footer-bottom" style="border-top:none;padding-top:0">
+      <p class="footer-copy">© 2025 Lumière Beauty.</p>
+    </div>
+  </footer>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     BOOKING PAGE
+══════════════════════════════════════════════════ -->
+<div id="page-booking" class="page">
+  <div class="booking-wrap">
+    <div style="margin-bottom:12px">
+      <span class="s-eyebrow">Reserve Your Experience</span>
+    </div>
+    <!-- Step Bar -->
+    <div class="booking-step-bar" id="bStepBar">
+      <div class="bstep active" data-step="1"><div class="bstep-dot">1</div><span class="bstep-label">Service</span></div>
+      <div class="bstep" data-step="2"><div class="bstep-dot">2</div><span class="bstep-label">Specialist</span></div>
+      <div class="bstep" data-step="3"><div class="bstep-dot">3</div><span class="bstep-label">Date</span></div>
+      <div class="bstep" data-step="4"><div class="bstep-dot">4</div><span class="bstep-label">Time</span></div>
+      <div class="bstep" data-step="5"><div class="bstep-dot">5</div><span class="bstep-label">Add-ons</span></div>
+      <div class="bstep" data-step="6"><div class="bstep-dot">6</div><span class="bstep-label">Summary</span></div>
+    </div>
+
+    <!-- STEP 1 — Service -->
+    <div class="bpanel active" id="bp1">
+      <h2 class="bpanel-title">Choose Your <em>Service</em></h2>
+      <p class="bpanel-sub">Select the treatment you wish to experience</p>
+      <div class="svc-select-grid">
+        <div class="svc-sel-card" onclick="selectService(this,'Balayage & Color','Hair',450,'2.5 hrs')">
+          <p class="svc-sel-cat">Hair</p><p class="svc-sel-name">Balayage &amp; Color</p>
+          <div class="svc-sel-meta"><span>2.5 hrs</span><span class="svc-sel-price">AED 450</span></div>
+        </div>
+        <div class="svc-sel-card" onclick="selectService(this,'Gold Radiance Facial','Skin',680,'75 min')">
+          <p class="svc-sel-cat">Skin</p><p class="svc-sel-name">Gold Radiance Facial</p>
+          <div class="svc-sel-meta"><span>75 min</span><span class="svc-sel-price">AED 680</span></div>
+        </div>
+        <div class="svc-sel-card" onclick="selectService(this,'Arabian Oud Ritual','Massage',520,'90 min')">
+          <p class="svc-sel-cat">Massage</p><p class="svc-sel-name">Arabian Oud Ritual</p>
+          <div class="svc-sel-meta"><span>90 min</span><span class="svc-sel-price">AED 520</span></div>
+        </div>
+        <div class="svc-sel-card" onclick="selectService(this,'Crystal Nail Art','Nails',220,'60 min')">
+          <p class="svc-sel-cat">Nails</p><p class="svc-sel-name">Crystal Nail Art</p>
+          <div class="svc-sel-meta"><span>60 min</span><span class="svc-sel-price">AED 220</span></div>
+        </div>
+        <div class="svc-sel-card" onclick="selectService(this,'Keratin Treatment','Hair',550,'3 hrs')">
+          <p class="svc-sel-cat">Hair</p><p class="svc-sel-name">Keratin Treatment</p>
+          <div class="svc-sel-meta"><span>3 hrs</span><span class="svc-sel-price">AED 550</span></div>
+        </div>
+        <div class="svc-sel-card" onclick="selectService(this,'Hot Stone Massage','Massage',380,'60 min')">
+          <p class="svc-sel-cat">Massage</p><p class="svc-sel-name">Hot Stone Massage</p>
+          <div class="svc-sel-meta"><span>60 min</span><span class="svc-sel-price">AED 380</span></div>
+        </div>
+      </div>
+      <div class="booking-footer"><span></span><button class="btn-fill" onclick="goStep(2)">Continue →</button></div>
+    </div>
+
+    <!-- STEP 2 — Specialist -->
+    <div class="bpanel" id="bp2">
+      <h2 class="bpanel-title">Choose Your <em>Specialist</em></h2>
+      <p class="bpanel-sub">All our specialists are internationally certified masters of their craft</p>
+      <div class="spec-sel-grid" id="spec-sel-grid"></div>
+      <div class="booking-footer">
+        <button class="btn-outline" onclick="goStep(1)">← Back</button>
+        <button class="btn-fill" onclick="goStep(3)">Continue →</button>
+      </div>
+    </div>
+
+    <!-- STEP 3 — Date -->
+    <div class="bpanel" id="bp3">
+      <h2 class="bpanel-title">Select a <em>Date</em></h2>
+      <p class="bpanel-sub">Choose your preferred appointment date</p>
+      <div class="cal-header">
+        <button class="cal-nav-btn" onclick="changeMonth(-1)">‹</button>
+        <span class="cal-month-name" id="cal-month-name">March 2025</span>
+        <button class="cal-nav-btn" onclick="changeMonth(1)">›</button>
+      </div>
+      <div class="cal-grid" id="cal-grid"></div>
+      <div class="booking-footer">
+        <button class="btn-outline" onclick="goStep(2)">← Back</button>
+        <button class="btn-fill" onclick="goStep(4)">Continue →</button>
+      </div>
+    </div>
+
+    <!-- STEP 4 — Time -->
+    <div class="bpanel" id="bp4">
+      <h2 class="bpanel-title">Select a <em>Time</em></h2>
+      <p class="bpanel-sub">Available slots for your chosen date</p>
+      <div class="time-grid" id="time-slots"></div>
+      <div class="booking-footer">
+        <button class="btn-outline" onclick="goStep(3)">← Back</button>
+        <button class="btn-fill" onclick="goStep(5)">Continue →</button>
+      </div>
+    </div>
+
+    <!-- STEP 5 — Add-ons -->
+    <div class="bpanel" id="bp5">
+      <h2 class="bpanel-title">Elevate Your <em>Experience</em></h2>
+      <p class="bpanel-sub">Enhance your treatment with optional luxury add-ons</p>
+      <div class="addon-grid" id="addon-grid"></div>
+      <div class="booking-footer">
+        <button class="btn-outline" onclick="goStep(4)">← Back</button>
+        <button class="btn-fill" onclick="goStep(6)">Continue →</button>
+      </div>
+    </div>
+
+    <!-- STEP 6 — Summary -->
+    <div class="bpanel" id="bp6">
+      <h2 class="bpanel-title">Booking <em>Summary</em></h2>
+      <p class="bpanel-sub">Review your appointment details before proceeding</p>
+      <div class="summary-card" id="sum-box"></div>
+      <div class="booking-footer">
+        <button class="btn-outline" onclick="goStep(5)">← Back</button>
+        <button class="btn-fill" onclick="showPage('payment')">Proceed to Payment →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAYMENT PAGE
+══════════════════════════════════════════════════ -->
+<div id="page-payment" class="page">
+  <div class="payment-wrap">
+    <div>
+      <h1 class="pay-heading">Secure <em>Payment</em></h1>
+      <p class="form-label" style="margin-bottom:12px">Choose Payment Method</p>
+      <div class="pay-methods">
+        <button class="pay-method-btn active" onclick="setPayMethod(this)">💳 Card</button>
+        <button class="pay-method-btn" onclick="setPayMethod(this)">🍎 Apple Pay</button>
+        <button class="pay-method-btn" onclick="setPayMethod(this)">G Pay</button>
+        <button class="pay-method-btn" onclick="setPayMethod(this)">👛 Wallet</button>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Cardholder Name</label>
+        <div class="card-field"><span class="card-field-icon">◻</span><input type="text" placeholder="Name on card"></div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Card Number</label>
+        <div class="card-field"><span class="card-field-icon">▫</span><input type="text" placeholder="0000  0000  0000  0000" maxlength="19"></div>
+      </div>
+      <div class="form-grid2">
+        <div class="form-group">
+          <label class="form-label">Expiry</label>
+          <div class="card-field"><input type="text" placeholder="MM / YY" maxlength="7"></div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">CVV</label>
+          <div class="card-field"><input type="text" placeholder="•••" maxlength="3"></div>
+        </div>
+      </div>
+      <p class="form-label" style="margin-bottom:10px">Promo Code</p>
+      <div class="promo-row">
+        <input class="form-input promo-inp" type="text" placeholder="Enter promo code">
+        <button class="btn-outline">Apply</button>
+      </div>
+      <button class="btn-fill" style="width:100%;padding:16px" onclick="showPage('confirmation')">Complete Booking</button>
+      <p style="font-size:11px;color:var(--text-muted);text-align:center;margin-top:14px;letter-spacing:0.05em">🔒 SSL encrypted. Your payment is 100% secure.</p>
+    </div>
+    <div>
+      <div class="order-box">
+        <p class="order-box-title">Order Summary</p>
+        <div class="sum-row"><span class="sum-label">Service</span><span class="sum-val" id="pay-svc">—</span></div>
+        <div class="sum-row"><span class="sum-label">Specialist</span><span class="sum-val" id="pay-spec">—</span></div>
+        <div class="sum-row"><span class="sum-label">Date &amp; Time</span><span class="sum-val" id="pay-dt">—</span></div>
+        <div class="sum-row"><span class="sum-label">Duration</span><span class="sum-val" id="pay-dur">—</span></div>
+        <div class="sum-row"><span class="sum-label">Add-ons</span><span class="sum-val" id="pay-addons">None</span></div>
+        <div class="sum-row"><span class="sum-label">Subtotal</span><span class="sum-val" id="pay-sub">—</span></div>
+        <div class="sum-row"><span class="sum-label">VAT (5%)</span><span class="sum-val" id="pay-tax">—</span></div>
+        <div class="sum-total">
+          <span class="sum-total-label">Total</span>
+          <span class="sum-total-val" id="pay-grand">—</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     CONFIRMATION PAGE
+══════════════════════════════════════════════════ -->
+<div id="page-confirmation" class="page">
+  <div class="confirm-wrap">
+    <div class="confirm-ring">✓</div>
+    <span class="confirm-id">Booking ID: LUM-2025-04817</span>
+    <h1 class="confirm-title">Booking <em>Confirmed</em></h1>
+    <p class="confirm-sub">We look forward to welcoming you to Lumière.<br>A confirmation has been sent to your email.</p>
+    <div class="confirm-detail-card">
+      <div class="sum-row"><span class="sum-label">Service</span><span class="sum-val" id="cf-svc">—</span></div>
+      <div class="sum-row"><span class="sum-label">Specialist</span><span class="sum-val" id="cf-spec">—</span></div>
+      <div class="sum-row"><span class="sum-label">Date &amp; Time</span><span class="sum-val" id="cf-dt">—</span></div>
+      <div class="sum-row"><span class="sum-label">Location</span><span class="sum-val">DIFC Gate Village, Dubai</span></div>
+    </div>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+      <button class="btn-fill" onclick="showPage('home')">← Back to Home</button>
+      <button class="btn-outline" onclick="showPage('profile')">View My Bookings</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     LOGIN PAGE
+══════════════════════════════════════════════════ -->
+<div id="page-login" class="page">
+  <div class="auth-split">
+    <div class="auth-visual">
+      <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=900&q=80" alt="Lumière">
+      <div class="auth-visual-copy">
+        <p class="auth-visual-quote">"Beauty is not in the face; beauty is a light in the <em>heart</em>."</p>
+        <p class="auth-visual-attr">— Kahlil Gibran</p>
+      </div>
+    </div>
+    <div class="auth-form-side">
+      <div class="auth-inner">
+        <span class="auth-logo">Lumi<em>è</em>re</span>
+        <h1 class="auth-title">Welcome Back</h1>
+        <p class="auth-sub">Sign in to manage your appointments and memberships</p>
+        <div class="form-group">
+          <label class="form-label">Email or Phone</label>
+          <input class="form-input" type="text" placeholder="hello@email.com">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Password</label>
+          <input class="form-input" type="password" placeholder="••••••••">
+          <a href="#" class="forgot-link">Forgot password?</a>
+          <div style="clear:both"></div>
+        </div>
+        <button class="btn-fill" style="width:100%;padding:15px" onclick="showPage('home')">Sign In</button>
+        <div class="divider-or"><span>or continue with</span></div>
+        <div class="social-row">
+          <button class="social-auth-btn" onclick="showPage('home')">🍎 Apple</button>
+          <button class="social-auth-btn" onclick="showPage('home')">G Google</button>
+        </div>
+        <p class="auth-switch">Don't have an account? <a href="#" onclick="showPage('signup')">Create one</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     SIGN UP PAGE
+══════════════════════════════════════════════════ -->
+<div id="page-signup" class="page">
+  <div class="auth-split">
+    <div class="auth-visual">
+      <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=900&q=80" alt="">
+      <div class="auth-visual-copy">
+        <p class="auth-visual-quote">"To be yourself in a world constantly trying to make you <em>something else</em>."</p>
+        <p class="auth-visual-attr">— Ralph Waldo Emerson</p>
+      </div>
+    </div>
+    <div class="auth-form-side">
+      <div class="auth-inner">
+        <span class="auth-logo">Lumi<em>è</em>re</span>
+        <h1 class="auth-title">Create Account</h1>
+        <p class="auth-sub">Join our community of refined beauty enthusiasts</p>
+        <div class="form-grid2">
+          <div class="form-group"><label class="form-label">First Name</label><input class="form-input" type="text" placeholder="Sofia"></div>
+          <div class="form-group"><label class="form-label">Last Name</label><input class="form-input" type="text" placeholder="Laurent"></div>
+        </div>
+        <div class="form-group"><label class="form-label">Email</label><input class="form-input" type="email" placeholder="sofia@email.com"></div>
+        <div class="form-group"><label class="form-label">Phone</label><input class="form-input" type="tel" placeholder="+971 50 000 0000"></div>
+        <div class="form-grid2">
+          <div class="form-group"><label class="form-label">Password</label><input class="form-input" type="password" placeholder="••••••••"></div>
+          <div class="form-group"><label class="form-label">Confirm</label><input class="form-input" type="password" placeholder="••••••••"></div>
+        </div>
+        <div class="form-group"><label class="form-label">Referral Code (optional)</label><input class="form-input" type="text" placeholder="FRIEND2025"></div>
+        <button class="btn-fill" style="width:100%;padding:15px" onclick="showPage('home')">Create Account</button>
+        <div class="divider-or"><span>or</span></div>
+        <div class="social-row">
+          <button class="social-auth-btn" onclick="showPage('home')">🍎 Apple</button>
+          <button class="social-auth-btn" onclick="showPage('home')">G Google</button>
+        </div>
+        <p class="auth-switch">Already have an account? <a href="#" onclick="showPage('login')">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PROFILE PAGE
+══════════════════════════════════════════════════ -->
+<div id="page-profile" class="page">
+  <div class="profile-shell">
+    <div class="profile-sidebar-pane">
+      <div class="ps-avatar-block">
+        <img class="ps-avatar" src="https://images.unsplash.com/photo-1494790108755-2616b2e13e09?w=200&q=80" alt="">
+        <p class="ps-name">Mariam Al Rashid</p>
+        <p class="ps-email">mariam@email.com</p>
+      </div>
+      <nav class="ps-nav">
+        <a href="#" class="active" onclick="showProfileTab('bookings',this)"><span class="ni">📅</span> My Bookings</a>
+        <a href="#" onclick="showProfileTab('membership',this)"><span class="ni">👑</span> Membership</a>
+        <a href="#" onclick="showProfileTab('wallet',this)"><span class="ni">💳</span> Wallet</a>
+        <a href="#" onclick="showProfileTab('settings',this)"><span class="ni">⚙</span> Settings</a>
+        <a href="#" onclick="showPage('login')"><span class="ni">→</span> Sign Out</a>
+      </nav>
+    </div>
+    <div class="profile-main-pane">
+
+      <!-- Bookings -->
+      <div data-tab id="ptab-bookings">
+        <p class="pm-section-title">My Bookings</p>
+        <div style="display:flex;gap:10px;margin-bottom:24px">
+          <button class="filter-pill active">Upcoming</button>
+          <button class="filter-pill">Past</button>
+          <button class="filter-pill">Cancelled</button>
+        </div>
+        <div class="bk-list">
+          <div class="bk-item">
+            <div class="bk-date"><div class="bk-day">24</div><div class="bk-mon">Apr</div></div>
+            <div><p class="bk-svc">Balayage &amp; Color</p><p class="bk-meta">3:00 PM · Sofia Laurent · DIFC Gate Village</p></div>
+            <div style="text-align:right"><span class="bk-status bk-upcoming">Upcoming</span><p style="font-size:14px;color:var(--copper);font-family:var(--serif);margin-top:8px">AED 450</p><a href="#" style="font-size:11px;color:var(--text-muted);text-decoration:none;display:block;margin-top:4px;letter-spacing:0.05em" onclick="showPage('booking')">Reschedule</a></div>
+          </div>
+          <div class="bk-item">
+            <div class="bk-date"><div class="bk-day">10</div><div class="bk-mon">Mar</div></div>
+            <div><p class="bk-svc">Gold Radiance Facial</p><p class="bk-meta">2:00 PM · Aisha Malik · DIFC Gate Village</p></div>
+            <div style="text-align:right"><span class="bk-status bk-done">Completed</span><p style="font-size:14px;color:var(--copper);font-family:var(--serif);margin-top:8px">AED 680</p></div>
+          </div>
+          <div class="bk-item">
+            <div class="bk-date"><div class="bk-day">15</div><div class="bk-mon">Feb</div></div>
+            <div><p class="bk-svc">Arabian Oud Ritual</p><p class="bk-meta">11:00 AM · Elena Petrov · DIFC Gate Village</p></div>
+            <div style="text-align:right"><span class="bk-status bk-done">Completed</span><p style="font-size:14px;color:var(--copper);font-family:var(--serif);margin-top:8px">AED 520</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Membership -->
+      <div data-tab id="ptab-membership" style="display:none">
+        <p class="pm-section-title">Membership Plans</p>
+        <div class="mem-cards">
+          <div class="mem-card">
+            <p class="mem-tier">Essential</p>
+            <p class="mem-name">Pearl</p>
+            <p class="mem-price">AED 299<span>/mo</span></p>
+            <ul class="mem-perks">
+              <li>10% off all services</li>
+              <li>Priority booking</li>
+              <li>1 complimentary service/month</li>
+              <li>Birthday gift</li>
+            </ul>
+            <button class="btn-outline" style="width:100%">Select Plan</button>
+          </div>
+          <div class="mem-card featured">
+            <span class="mem-feat-badge">Most Popular</span>
+            <p class="mem-tier">Premium</p>
+            <p class="mem-name">Gold</p>
+            <p class="mem-price">AED 599<span>/mo</span></p>
+            <ul class="mem-perks">
+              <li>20% off all services</li>
+              <li>VIP priority booking</li>
+              <li>3 complimentary services/month</li>
+              <li>Exclusive member events</li>
+              <li>Luxury product kit</li>
+            </ul>
+            <button class="btn-fill" style="width:100%">Current Plan ✓</button>
+          </div>
+          <div class="mem-card">
+            <p class="mem-tier">Elite</p>
+            <p class="mem-name">Diamond</p>
+            <p class="mem-price">AED 1,299<span>/mo</span></p>
+            <ul class="mem-perks">
+              <li>35% off all services</li>
+              <li>Dedicated personal stylist</li>
+              <li>Unlimited services/month</li>
+              <li>Private suite access</li>
+              <li>Home visit services</li>
+            </ul>
+            <button class="btn-outline" style="width:100%">Upgrade</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wallet -->
+      <div data-tab id="ptab-wallet" style="display:none">
+        <p class="pm-section-title">Wallet &amp; Payments</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:32px">
+          <div style="background:var(--espresso);padding:28px;border:1px solid rgba(201,168,74,0.3)">
+            <p style="font-size:10px;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold-light);margin-bottom:8px">Lumière Credits</p>
+            <p style="font-family:var(--serif);font-size:38px;font-weight:400;color:var(--ivory)">AED 240</p>
+            <p style="font-size:12px;color:rgba(250,248,243,0.5);margin-top:6px">Available balance</p>
+          </div>
+          <div style="background:var(--cream);border:1px solid var(--border);padding:28px">
+            <p style="font-size:10px;letter-spacing:0.3em;text-transform:uppercase;color:var(--copper);margin-bottom:8px">Lifetime Total</p>
+            <p style="font-family:var(--serif);font-size:38px;font-weight:400;color:var(--espresso)">AED 3,420</p>
+            <p style="font-size:12px;color:var(--text-muted);margin-top:6px">Total spent</p>
+          </div>
+        </div>
+        <p class="pm-section-title">Transaction History</p>
+        <div class="bk-list">
+          <div class="bk-item" style="grid-template-columns:1fr auto">
+            <div><p class="bk-svc">Gold Radiance Facial</p><p class="bk-meta">March 10, 2025 · Card ending 4521</p></div>
+            <div style="text-align:right"><p style="color:var(--copper);font-family:var(--serif);font-size:18px">−AED 680</p><p style="font-size:11px;color:var(--text-muted)">Paid</p></div>
+          </div>
+          <div class="bk-item" style="grid-template-columns:1fr auto">
+            <div><p class="bk-svc">Credits Added</p><p class="bk-meta">February 28, 2025 · Referral Bonus</p></div>
+            <div style="text-align:right"><p style="color:#5a8a5a;font-family:var(--serif);font-size:18px">+AED 240</p><p style="font-size:11px;color:var(--text-muted)">Credit</p></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Settings -->
+      <div data-tab id="ptab-settings" style="display:none">
+        <p class="pm-section-title">Account Settings</p>
+        <div style="max-width:480px">
+          <div class="form-group"><label class="form-label">Full Name</label><input class="form-input" type="text" value="Mariam Al Rashid"></div>
+          <div class="form-group"><label class="form-label">Email</label><input class="form-input" type="email" value="mariam@email.com"></div>
+          <div class="form-group"><label class="form-label">Phone</label><input class="form-input" type="tel" value="+971 50 123 4567"></div>
+          <div class="form-group"><label class="form-label">New Password</label><input class="form-input" type="password" placeholder="Leave blank to keep current"></div>
+          <button class="btn-fill" style="margin-top:8px">Save Changes</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     ABOUT PAGE
+══════════════════════════════════════════════════ -->
+<div id="page-about" class="page">
+  <div class="about-hero">
+    <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1600&q=80" alt="Lumière Interior">
+  </div>
+  <div class="about-body">
+    <div class="about-grid">
+      <div>
+        <span class="s-eyebrow reveal">Our Story</span>
+        <h2 class="s-title reveal reveal-delay-1">A Legacy of <em>Beauty</em></h2>
+        <div class="s-line reveal reveal-delay-2"></div>
+        <p style="font-size:14px;color:var(--text-muted);line-height:1.9;margin-bottom:18px" class="reveal reveal-delay-3">Founded in 2013 in the heart of Dubai, Lumière was born from a singular vision: to create a sanctuary where luxury and artistry converge into an experience that transcends the ordinary.</p>
+        <p style="font-size:14px;color:var(--text-muted);line-height:1.9" class="reveal reveal-delay-4">Our founder, Isabelle Laurent, trained in Paris and New York before bringing her refined aesthetic to the UAE, weaving together global techniques with the warmth of Arabian hospitality.</p>
+        <div style="margin-top:32px" class="reveal">
+          <button class="btn-fill" onclick="showPage('booking')">Book an Experience</button>
+        </div>
+      </div>
+      <div class="about-img-col reveal">
+        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700&q=80" alt="Salon">
+      </div>
+    </div>
+    <div style="margin-bottom:32px">
+      <span class="s-eyebrow reveal">What Drives Us</span>
+      <h2 class="s-title reveal reveal-delay-1">Our <em>Philosophy</em></h2>
+      <div class="s-line reveal reveal-delay-2"></div>
+    </div>
+    <div class="phil-cards">
+      <div class="phil-card reveal">
+        <div class="phil-icon">✦</div>
+        <p class="phil-title">Uncompromising Quality</p>
+        <p class="phil-text">We use only the finest ingredients — from Moroccan argan to Swiss stem cell technology — to deliver treatments that truly transform.</p>
+      </div>
+      <div class="phil-card reveal reveal-delay-2">
+        <div class="phil-icon">◈</div>
+        <p class="phil-title">Personalised Artistry</p>
+        <p class="phil-text">Every client is a unique canvas. Our specialists craft bespoke experiences tailored to your individual beauty and lifestyle.</p>
+      </div>
+      <div class="phil-card reveal reveal-delay-3">
+        <div class="phil-icon">❋</div>
+        <p class="phil-title">Enduring Elegance</p>
+        <p class="phil-text">We honour timeless techniques while embracing the finest innovations in aesthetic science — beauty that endures beyond trends.</p>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <div class="footer-bottom" style="border-top:none;padding-top:0">
+      <p class="footer-copy">© 2025 Lumière Beauty.</p>
+    </div>
+  </footer>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     CONTACT PAGE
+══════════════════════════════════════════════════ -->
+<div id="page-contact" class="page">
+  <div class="page-hero">
+    <div class="page-hero-big">Contact</div>
+    <div class="page-hero-inner">
+      <span class="s-eyebrow">Get in Touch</span>
+      <h1 class="s-title">Visit <em>Us</em></h1>
+      <div class="s-line"></div>
+    </div>
+  </div>
+  <section style="padding:80px 60px">
+    <div class="contact-grid">
+      <div>
+        <div style="margin-bottom:32px">
+          <span class="contact-info-label">Address</span>
+          <p class="contact-info-val">DIFC Gate Village, Building 7<br>Dubai International Financial Centre<br>Dubai, United Arab Emirates</p>
+        </div>
+        <div style="margin-bottom:32px">
+          <span class="contact-info-label">Opening Hours</span>
+          <p class="contact-info-val">Monday – Saturday: 9:00 AM – 9:00 PM<br>Sunday: 10:00 AM – 7:00 PM</p>
+        </div>
+        <div style="margin-bottom:32px">
+          <span class="contact-info-label">Contact</span>
+          <p class="contact-info-val">+971 4 123 4567<br>hello@lumiere.ae<br>WhatsApp: +971 50 123 4567</p>
+        </div>
+        <div class="contact-ctas">
+          <button class="btn-fill">📞 Call Us</button>
+          <button class="btn-outline">💬 WhatsApp</button>
+        </div>
+        <div class="map-box">
+          <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=600&q=80" alt="Map">
+          <span>View on Google Maps →</span>
+        </div>
+      </div>
+      <div>
+        <h2 style="font-family:var(--serif);font-size:26px;margin-bottom:28px;color:var(--espresso)">Send an <em style="color:var(--copper)">Enquiry</em></h2>
+        <div class="form-group"><label class="form-label">Name</label><input class="form-input" type="text" placeholder="Your name"></div>
+        <div class="form-group"><label class="form-label">Email</label><input class="form-input" type="email" placeholder="Your email"></div>
+        <div class="form-group"><label class="form-label">Phone</label><input class="form-input" type="tel" placeholder="+971 50 000 0000"></div>
+        <div class="form-group"><label class="form-label">Message</label><textarea class="form-input" rows="5" placeholder="How can we help you?"></textarea></div>
+        <button class="btn-fill" style="width:100%">Send Message</button>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="footer-bottom" style="border-top:none;padding-top:0">
+      <p class="footer-copy">© 2025 Lumière Beauty.</p>
+    </div>
+  </footer>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     FAQ PAGE
+══════════════════════════════════════════════════ -->
+<div id="page-faq" class="page">
+  <div class="page-hero">
+    <div class="page-hero-big">FAQ</div>
+    <div class="page-hero-inner">
+      <span class="s-eyebrow">Help &amp; Support</span>
+      <h1 class="s-title">Frequently Asked <em>Questions</em></h1>
+      <div class="s-line"></div>
+    </div>
+  </div>
+  <section style="padding:80px 60px">
+    <div class="faq-wrap">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">How far in advance should I book? <div class="faq-icon">+</div></div>
+        <div class="faq-a">We recommend booking at least 48–72 hours in advance to ensure your preferred specialist and time slot are available. For weekends, 1 week ahead is ideal. Same-day appointments are occasionally available — please call us directly.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">What is your cancellation policy? <div class="faq-icon">+</div></div>
+        <div class="faq-a">We require 24 hours notice for cancellations or rescheduling without charge. Cancellations within 24 hours are subject to a 50% service fee. No-shows are charged in full. We understand circumstances change — please contact us as early as possible.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Do you offer gift cards? <div class="faq-icon">+</div></div>
+        <div class="faq-a">Yes! Lumière gift cards are available in any denomination, purchasable in-salon or online. They never expire and make a truly luxurious gift. We also offer beautifully curated experience packages for extra-special occasions.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">What products do you use? <div class="faq-icon">+</div></div>
+        <div class="faq-a">We exclusively partner with world-class brands including Kérastase, La Mer, ESPA, and Thalgo. All products are carefully selected for efficacy, luxury, and safety. We are proud to be cruelty-free and increasingly sustainable in our product choices.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Do you have parking available? <div class="faq-icon">+</div></div>
+        <div class="faq-a">Complimentary valet parking is available for all Lumière clients during their appointment. Simply inform reception upon arrival. The salon is also easily accessible from the DIFC Metro Station.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Can I request a specific specialist? <div class="faq-icon">+</div></div>
+        <div class="faq-a">Absolutely. During booking, simply select your preferred specialist. We maintain detailed client profiles so your favourite specialist will know your preferences, history, and any sensitivities for a truly personalised experience every time.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">Do you offer bridal or group packages? <div class="faq-icon">+</div></div>
+        <div class="faq-a">We specialise in bespoke bridal experiences and group bookings. Our private suites can accommodate parties of up to 6. Please contact us at least 2 weeks in advance for bridal bookings to discuss your personalised package.</div>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="footer-bottom" style="border-top:none;padding-top:0">
+      <p class="footer-copy">© 2025 Lumière Beauty.</p>
+    </div>
+  </footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
